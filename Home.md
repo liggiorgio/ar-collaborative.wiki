@@ -12,6 +12,7 @@ Here you can find a general description of the library, some step-by-step guides
 - Usage Considerations
   - Surroundings Detection
   - Networking
+- The Shared Reference Frame
 - Components
   - ARC Setup Manager
   - ARC User
@@ -19,4 +20,8 @@ Here you can find a general description of the library, some step-by-step guides
   - ARC Session
   - ARC Entity
   - Other Components
+- Entities
+  - Spawning
+  - Manipulation
+- Event System
 - API Reference
