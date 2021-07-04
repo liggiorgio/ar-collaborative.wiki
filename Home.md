@@ -5,8 +5,8 @@ Here you can find a general description of the library, some step-by-step guides
 # Contents
 
 - [Getting Started with ARC](https://github.com/liggiorgio/ar-collaborative/wiki/Getting-Started-with-ARC)
-- Importing the Library
-- First Steps with ARC
+- [Importing the Library](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library)
+- [First Steps with ARC](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC)
   - How ARC Works
   - The "Hello ARC" App
   - Building on "Hello ARC"
