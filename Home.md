@@ -7,7 +7,7 @@ Here you can find a general description of the library, some step-by-step guides
 - Getting Started with ARC
 - Library Installation
 - First Steps with ARC
-  - Your first multiuser AR app "Hello ARC"
+  - Your first app "Hello ARC"
   - Building on "Hello ARC"
 - Usage Considerations
   - Surroundings Detection
