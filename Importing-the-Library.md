@@ -11,6 +11,8 @@ The *ARC* folder contains the main scripts you will use during the development. 
 
 The [`TextureScale.cs`](https://github.com/liggiorgio/ar-collaborative/blob/master/Assets/ARC/Core/TextureScale.cs) script comes originally from the [Unify Community Wiki](http://wiki.unity3d.com/index.php/TextureScale#TextureScale.cs) but is included nonetheless for practical purposes.
 
+---
+
 <div align="center">
 
 | [🡄 Prev](https://github.com/liggiorgio/ar-collaborative/wiki/Getting-Started-with-ARC) | [Next 🡆](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC) |
