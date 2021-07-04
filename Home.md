@@ -14,14 +14,14 @@ Here you can find a general description of the library, some step-by-step guides
   - Surroundings Detection
   - Networking
 - The Shared Reference Frame
-- Components
+- [Components](https://github.com/liggiorgio/ar-collaborative/wiki/Components)
   - ARC Setup Manager
   - ARC User
   - ARC Session Listener
   - ARC Session
   - ARC Entity
   - Other Components
-- Entities
+- [Entities](https://github.com/liggiorgio/ar-collaborative/wiki/Entities)
   - Spawning
   - Manipulation
 - Event System
