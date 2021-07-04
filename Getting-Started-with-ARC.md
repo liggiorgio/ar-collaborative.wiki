@@ -9,3 +9,10 @@ AR Collaborative, ARC for short, is a library built for the Unity game engine to
 | | | Using the Event System |
 
 You can also download the [ARC Sandbox sample app](https://github.com/liggiorgio/ar-collaborative/tree/master/Assets/Examples/ARCSandbox) to discover at a glance what is possible to create with the library!
+
+<div align="center">
+
+| [Next 🡆](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library) |
+|-|
+
+</div>
