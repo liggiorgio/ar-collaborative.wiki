@@ -1,1 +1,1 @@
-&copy; 2021 Giorgio Liggio
+<div align="center">&copy; 2021 Giorgio Liggio</div>
