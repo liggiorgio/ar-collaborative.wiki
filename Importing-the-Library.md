@@ -10,3 +10,10 @@ or:
 The *ARC* folder contains the main scripts you will use during the development. The *Editor* folder contains some scripts to improve the development experience when using the Unity Inspector. The *Core* folder contains structs, enums and additional classes used by the library under the hood.
 
 The [`TextureScale.cs`](https://github.com/liggiorgio/ar-collaborative/blob/master/Assets/ARC/Core/TextureScale.cs) script comes originally from the [Unify Community Wiki](http://wiki.unity3d.com/index.php/TextureScale#TextureScale.cs) but is included nonetheless for practical purposes.
+
+<div align="center">
+
+| [🡄 Prev](https://github.com/liggiorgio/ar-collaborative/wiki/Getting-Started-with-ARC) | [Next 🡆](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC) |
+|-|-|
+
+</div>
