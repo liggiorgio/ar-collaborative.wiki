@@ -1,1 +1,0 @@
-https://github.com/liggiorgio/ar-collaborative/wiki/Entities
