@@ -12,7 +12,7 @@ You can also download the [ARC Sandbox sample app](https://github.com/liggiorgio
 
 <div align="center">
 
-| [Next 🡆](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library) |
+| [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library) |
 |-|
 
 </div>
