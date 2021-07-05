@@ -110,11 +110,11 @@ You may have noticed that when adding the `ARCSetupManager` component, a `Captai
 10. Inside the `ARCSetupManager` component tab, locate the `Static Scene Prefab` field.
 11. Drag the **Scenery** prefab from above into the empty slot.
 
-## Create the UI
+## Create a User Interface
 
 The current object setup is enough for a simple scene. Since the ARC library needs user input to work, we will create a user interface to interact with it.
 
-
+1. 
 
 ---
 
