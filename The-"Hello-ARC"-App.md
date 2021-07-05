@@ -30,7 +30,7 @@ First, we must create a basic AR scene for the project. According to the [Scene 
 
 Your project hierarchy should now look like this:
 
-![Sample scene hierarchy](asd)
+![Sample scene hierarchy](link)
 
 ## Create the Basic Components
 
@@ -38,7 +38,7 @@ In this section, we will create the basic building blocks of a multiuser shared 
 
 ### Creating the ARC Manager
 
-In this section, we will add an ARC Setup Manager.
+In this section, we will add an ARC Manager.
 
 1. Right-click in the Hierarchy tab of the Main Unity Window.
 2. Select **Create Empty**.
@@ -49,16 +49,39 @@ In this section, we will add an ARC Setup Manager.
 4. Select **ARC Manager**.
 5. Click **Add Component** in the Inspector Tab.
 6. Select **ARC** from the list shown.
-7. Select the `ARC Setup Manager` Component from the list displayed.
+7. Select the `ARCSetupManager` component from the list displayed.
 8. Save your scene.
 
 ## Setting up CaptainsMess
 
-You may have noticed that when adding the `ARCSetupManager` Component, a `CaptainsMess` component is added as well. This is because the ARC library requires it to manage networking. We will now set it up with a user Prefab and a network event listener.
+You may have noticed that when adding the `ARCSetupManager` component, a `CaptainsMess` component is added as well. This is because the ARC library requires it to manage networking. We will now set it up with a user Prefab and a network event listener.
 
 ### Creating an object to spawn for each connected user
 
+1. Right-click in the Hierarchy tab of the Main Unity Window.
+2. Select **Create Empty**.
+3. Rename it **User**.
+4. Add an `ARCUser` component.
+5. Click the **Assets** folder.
+6. Create a new folder and call it **Prefabs**.
+7. Make **User** a prefab by dragging it to the **Prefabs** folder you just created.
+8. Delete **User** from the scene.
 
+> We remove **User** because we will be using **CaptainsMess** to spawn the user. The library cannot track objects that start in the scene.
+
+9. Select **ARC Manager**.
+10. Inside the `CaptainsMess` component tab, locate the `Player Prefabs` field.
+11. Drag the user prefab from above into the empty slot.
+
+### Creating an object to invoke networking events
+
+1. Right-click in the Hierarchy tab of the Main Unity Window.
+2. Select **Create Empty**.
+3. Rename it **ARC Listener**.
+4. Add an `ARCSessionListener` component.
+5. Select **ARC Manager**.
+6. Inside the `CaptainsMess` component tab, locate the `Listener` field.
+7. Drag the **ARC Listener** game object from the Hierarchy into the empty slot.
 
 ---
 
