@@ -52,20 +52,20 @@ In this section, we will add an ARC Manager.
 7. Select the `ARCSetupManager` component from the list displayed.
 8. Save your scene.
 
-## Setting up CaptainsMess
+### Setting up CaptainsMess
 
 You may have noticed that when adding the `ARCSetupManager` component, a `CaptainsMess` component is added as well. This is because the ARC library requires it to manage networking. We will now set it up with a user Prefab and a network event listener.
 
-### Creating an object to spawn for each connected user
+#### Creating an object to spawn for each connected user
 
 1. Right-click in the Hierarchy tab of the Main Unity Window.
 2. Select **Create Empty**.
-3. Rename it **User**.
+3. Rename it **ARC User**.
 4. Add an `ARCUser` component.
 5. Click the **Assets** folder.
 6. Create a new folder and call it **Prefabs**.
-7. Make **User** a prefab by dragging it to the **Prefabs** folder you just created.
-8. Delete **User** from the scene.
+7. Make **ARC User** a prefab by dragging it to the **Prefabs** folder you just created.
+8. Delete **ARC User** from the scene.
 
 > We remove **User** because we will be using **CaptainsMess** to spawn the user. The library cannot track objects that start in the scene.
 
@@ -73,7 +73,7 @@ You may have noticed that when adding the `ARCSetupManager` component, a `Captai
 10. Inside the `CaptainsMess` component tab, locate the `Player Prefabs` field.
 11. Drag the user prefab from above into the empty slot.
 
-### Creating an object to invoke networking events
+#### Creating an object to invoke networking events
 
 1. Right-click in the Hierarchy tab of the Main Unity Window.
 2. Select **Create Empty**.
@@ -82,6 +82,39 @@ You may have noticed that when adding the `ARCSetupManager` component, a `Captai
 5. Select **ARC Manager**.
 6. Inside the `CaptainsMess` component tab, locate the `Listener` field.
 7. Drag the **ARC Listener** game object from the Hierarchy into the empty slot.
+
+### Creating an object to spawn for the current session
+
+1. Right-click in the Hierarchy tab of the Main Unity Window.
+2. Select **Create Empty**.
+3. Rename it **ARC Session**.
+4. Add an `ARCSession` component.
+5. Click the **Assets** folder.
+6. Make **ARC Session** a prefab by dragging it to the **Prefabs** folder.
+7. Delete **ARC Session** from the scene.
+8. Select **ARC Listener**.
+9. Inside the `ARCSessionListener` component tab, locate the `Shared Session Prefab` field.
+10. Drag the **ARC Session** prefab from above into the empty slot.
+
+### Creating a static scenery
+
+1. Right-click in the Hierarchy tab of the Main Unity Window.
+2. Select **Create Empty**.
+3. Rename it **Scenery** and centre it at `(0, 0, 0)`.
+4. Create some 3D objects and place them around the scene.
+5. Select all 3D objects above and parent them to the **Scenery** object.
+6. Click the **Assets** folder.
+7. Make **Scenery** a prefab by dragging it to the **Prefabs** folder.
+8. Delete **Scenery** from the scene.
+9. Select **ARC Manager**.
+10. Inside the `ARCSetupManager` component tab, locate the `Static Scene Prefab` field.
+11. Drag the **Scenery** prefab from above into the empty slot.
+
+## Create the UI
+
+The current object setup is enough for a simple scene. Since the ARC library needs user input to work, we will create a user interface to interact with it.
+
+
 
 ---
 
