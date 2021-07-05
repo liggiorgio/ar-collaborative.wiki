@@ -12,7 +12,7 @@ In this section:
 
 <div align="center">
 
-| [🡄 Prev](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library) | [Next 🡆](https://github.com/liggiorgio/ar-collaborative/wiki/How-ARC-Works) |
+| [⟨ Prev](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library) | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/How-ARC-Works) |
 |-|-|
 
 </div>
