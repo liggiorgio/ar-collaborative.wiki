@@ -2,7 +2,7 @@ Welcome to the AR Collaborative wiki!
 
 Here you can find a general description of the library, some step-by-step guides to create your first multiuser AR app, and an explanation of each component as well as its usage and its exposed API code reference.
 
-# Contents
+## Contents
 
 - [Getting Started with ARC](https://github.com/liggiorgio/ar-collaborative/wiki/Getting-Started-with-ARC)
 - [Importing the Library](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library)
