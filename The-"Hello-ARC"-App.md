@@ -26,7 +26,7 @@ First, we must create a basic AR scene for the project. According to the [Scene 
 
 1. Right-click in the scene hierarchy.
 2. Select **XR > AR Session** and **XR > AR Session Origin** from the context menu.
-3. Select the "AR Camera" game object in the scene hierarchy, and set its tag to "MainCamera".
+3. Select the **AR Camera** game object in the scene hierarchy, and set its tag to `MainCamera`.
 
 Your project hierarchy should now look like this:
 
@@ -36,11 +36,29 @@ Your project hierarchy should now look like this:
 
 In this section, we will create the basic building blocks of a multiuser shared session.
 
-### Creating the ARC Setup Manager
+### Creating the ARC Manager
 
-In this section, we will add an ARC Setup Manager and define its session settings.
+In this section, we will add an ARC Setup Manager.
 
-1. 
+1. Right-click in the Hierarchy tab of the Main Unity Window.
+2. Select **Create Empty**.
+3. Rename the `GameObject` **ARC Manager**.
+
+> There should only be one **ARC Manager** in your scene. It is the object that contains the `ARCSetupManager` component. You may get unexpected results if you create more than one **ARC Manager**.
+
+4. Select **ARC Manager**.
+5. Click **Add Component** in the Inspector Tab.
+6. Select **ARC** from the list shown.
+7. Select the `ARC Setup Manager` Component from the list displayed.
+8. Save your scene.
+
+## Setting up CaptainsMess
+
+You may have noticed that when adding the `ARCSetupManager` Component, a `CaptainsMess` component is added as well. This is because the ARC library requires it to manage networking. We will now set it up with a user Prefab and a network event listener.
+
+### Creating an object to spawn for each connected user
+
+
 
 ---
 
