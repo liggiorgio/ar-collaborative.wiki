@@ -15,7 +15,7 @@ The [`TextureScale.cs`](https://github.com/liggiorgio/ar-collaborative/blob/mast
 
 <div align="center">
 
-| [🡄 Prev](https://github.com/liggiorgio/ar-collaborative/wiki/Getting-Started-with-ARC) | [Next 🡆](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC) |
+| [⟨ Prev](https://github.com/liggiorgio/ar-collaborative/wiki/Getting-Started-with-ARC) | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC) |
 |-|-|
 
 </div>
