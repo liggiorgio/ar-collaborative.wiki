@@ -6,3 +6,14 @@ ARC's operating principle is simple: Let devices track their own position relati
 - **CONNECTION:** Users connect to the same local network lobby. The current connection model is client-server, but session creation can be simplified using CaptainsMess' `AutoConnect()` functionality.
 - **CAPTURE:** These points of interest can be flat objects - like a book, a drawing, or even a tablecloth - on a horizontal surface such as a table. They are then captured by the session host as top-down photos and will later act as *markers* in the physical environment. After confirmation, photos are shared with other connected users, as well as later joiners.
 - **SCANNING:** Finally, all connected users must hover their device over the photographed objects. After detecting all markers, the app will display the AR content at the same position for everyone.
+
+Once set up the app to perform the steps above, you can start developing your app content.
+
+---
+
+<div align="center">
+
+| [🡄 Prev](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC) | [Next 🡆](https://github.com/liggiorgio/ar-collaborative/wiki/The-%22Hello-ARC%22-App) |
+|-|-|
+
+</div>
