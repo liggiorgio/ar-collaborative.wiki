@@ -7,9 +7,9 @@ Here you can find a general description of the library, some step-by-step guides
 - [Getting Started with ARC](https://github.com/liggiorgio/ar-collaborative/wiki/Getting-Started-with-ARC)
 - [Importing the Library](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library)
 - [First Steps with ARC](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC)
-  - [How ARC Works](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC#how-arc-works)
-  - [The "Hello ARC" App](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC#the-hello-arc-app)
-  - [Building on "Hello ARC"](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC#building-on-hello-arc)
+  - [How ARC Works](https://github.com/liggiorgio/ar-collaborative/wiki/How-ARC-Works)
+  - [The "Hello ARC" App](https://github.com/liggiorgio/ar-collaborative/wiki/The-%22Hello-ARC%22-App)
+  - [Building on "Hello ARC"](https://github.com/liggiorgio/ar-collaborative/wiki/Building-on-%22Hello-ARC%22)
 - [Usage Considerations](https://github.com/liggiorgio/ar-collaborative/wiki/Usage-Considerations)
   - Surroundings Detection
   - Networking
