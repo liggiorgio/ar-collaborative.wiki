@@ -30,7 +30,7 @@ First, we must create a basic AR scene for the project. According to the [Scene 
 
 Your project hierarchy should now look like this:
 
-![Sample scene hierarchy](link)
+![Sample scene hierarchy](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_0.png)
 
 ## Create the Basic Components
 
