@@ -13,7 +13,7 @@ Once set up the app to perform the steps above, you can start developing your ap
 
 <div align="center">
 
-| [🡄 Prev](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC) | [Next 🡆](https://github.com/liggiorgio/ar-collaborative/wiki/The-%22Hello-ARC%22-App) |
+| [⟨ Prev](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC) | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/The-%22Hello-ARC%22-App) |
 |-|-|
 
 </div>
