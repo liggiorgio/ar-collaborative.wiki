@@ -18,7 +18,7 @@ TODO
 
 <div align="center">
 
-| [🡄 Prev](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library) | [Next 🡆](link) |
+| [🡄 Prev](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library) | [Next 🡆](https://github.com/liggiorgio/ar-collaborative/wiki/Usage-Considerations) |
 |-|-|
 
 </div>
