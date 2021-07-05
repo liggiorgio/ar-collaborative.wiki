@@ -2,7 +2,7 @@ AR Collaborative, ARC for short, is a library built for the Unity game engine to
 
 | Installation | Getting Started | Learning More |
 |--------------|-----------------|---------------|
-| [Importing the Library in Unity](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library) | [How the Library Works](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC) | Usage Considerations |
+| [Importing the Library in Unity](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library) | [How the Library Works](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC) | [Usage Considerations](https://github.com/liggiorgio/ar-collaborative/wiki/Usage-Considerations) |
 | | [Your First Multiuser App](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC#the-hello-arc-app) | The Session Reference Frame |
 | | [Building on the First App](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC#building-on-hello-arc) | [Components Description](https://github.com/liggiorgio/ar-collaborative/wiki/Components) |
 | | | [Working with Entities](https://github.com/liggiorgio/ar-collaborative/wiki/Entities) |
