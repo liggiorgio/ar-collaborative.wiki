@@ -122,6 +122,7 @@ The current object setup is enough for a simple scene. Since the ARC library nee
 4. Expand the **ButtonStart** hierarchy, and select the nested **Text** `GameObject`.
 5. Inside the `Text` component tab, locate the `Text` field and change its content to "Start".
 6. Create three more buttons, rename them **ButtonCancel**, **ButtonCapture**, and **ButtonContinue** respectively, and change their description text accordingly.
+7. Set all buttons inactive except for **ButtonStart**.
 
 ### Making the UI buttons interactive
 
@@ -190,10 +191,10 @@ In this section, we will use the `ARCSessionListener` events to control the UI v
 ## Add gizmos when tracking the markers
 
 1. Right-click in the Hierarchy tab of the Main Unity Window.
-2. Select **3D > Sphere**.
+2. Select **3D Object > Sphere**.
 3. Rename the new `GameObject` **GizmoScanning**.
 4. Set its scale to `(0.1, 0.1, 0.1)`.
-5. Select **3D > Cube**.
+5. Select **3D Object > Cube**.
 6. Rename the new `GameObject` **GizmoScanned**.
 7. Set its scale to `(0.1, 0.1, 0.1)`.
 8. Click the **Assets** folder.
