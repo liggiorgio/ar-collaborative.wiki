@@ -25,4 +25,4 @@ Here you can find a general description of the library, some step-by-step guides
   - Spawning
   - Manipulation
 - Event System
-- API Reference
+- Scripting API
