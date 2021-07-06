@@ -1,4 +1,4 @@
-This "Hello World" tutorial walks you through creating a project, installing the ARC library, and creating the basic components for your first networked game.
+This "Hello World" guide walks you through creating a project, installing the ARC library, and creating the basic components for your first networked game.
 
 ## Requirements
 
