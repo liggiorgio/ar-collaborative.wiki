@@ -2,7 +2,7 @@ This "Hello World" tutorial walks you through creating a project, installing the
 
 ## Requirements
 
-This tutorial requires a Unity version that supports the [Multiplayer HLAPI](https://docs.unity3d.com/Manual/UNetUsingHLAPI.html), the [AR Foundation](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@4.0/manual/index.html) package, and the [ARCore](https://docs.unity3d.com/Packages/com.unity.xr.arcore@4.0/manual/index.html) or [ARKit](https://docs.unity3d.com/Packages/com.unity.xr.arkit@4.0/manual/index.html) XR plugins.
+This tutorial requires a Unity version that supports the [Multiplayer HLAPI](https://docs.unity3d.com/Manual/UNetUsingHLAPI.html), the [AR Foundation](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@4.0/manual/index.html) package, and the [ARCore](https://docs.unity3d.com/Packages/com.unity.xr.arcore@4.0/manual/index.html) or [ARKit](https://docs.unity3d.com/Packages/com.unity.xr.arkit@4.0/manual/index.html) XR plugins, as well as an AR-capable mobile device.
 
 ## Create a new project in Unity
 
@@ -135,14 +135,96 @@ The current object setup is enough for a simple scene. Since the ARC library nee
 > We are adding a *listener* to the button's `OnClick` event. When the button is clicked (or tapped), the `CaptainsMess.AutoConnect()` function will be triggered.
 
 7. Repeat steps 1-6 for the other three buttons:
-   - **ButtonCancel:** add the `CaptainsMess.Cancel()` function.
-   - **ButtonCapture:** add the `ARCSetupManager.CaptureImage()` function.
-   - **ButtonContinue:** add the `ARCSetupManager.SubmitCapturedImages()` function.
+    - **ButtonCancel:** add the `CaptainsMess.Cancel()` function.
+    - **ButtonCapture:** add the `ARCSetupManager.CaptureImage()` function.
+    - **ButtonContinue:** add the `ARCSetupManager.SubmitCapturedImages()` function.
 
 ### Showing/hiding the UI
 
+In this section, we will use the `ARCSessionListener` events to control the UI visibility. This way, the user will see only buttons related to the current app state.
 
+1. Select **ARC Listener** in the Hierarchy tab of the Main Unity Window.
+2. Inside the `ARCSessionListener` component tab, locate the `Start Connecting ()` field.
+3. Add a slot for **ButtonStart** and assign the `GameObject.SetActive` function with argument `false`.
+4. Add a slot for **ButtonCancel** and assign the `GameObject.SetActive` function with argument `true`.
 
+![Start Connecting preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_1.png)
+
+> We are adding more *listeners* to the events. This time, they are invoked by another script rather than being triggered by clicking a button.
+
+5. Inside the `ARCSessionListener` component tab, locate the `Stop Connecting ()` field.
+6. Add a slot for **ButtonStart** and assign the `GameObject.SetActive` function with argument `true`.
+7. Add a slot for **ButtonCancel** and assign the `GameObject.SetActive` function with argument `false`.
+
+![Stop Connecting preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_2.png)
+
+8. Inside the `ARCSessionListener` component tab, locate the `Joined Lobby ()` field.
+9. Add a slot for **ButtonStart** and assign the `GameObject.SetActive` function with argument `false`.
+10. Add a slot for **ButtonCancel** and assign the `GameObject.SetActive` function with argument `false`.
+
+![Joined Lobby preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_3.png)
+
+11. Inside the `ARCSessionListener` component tab, locate the `Server Created ()` field.
+12. Add a slot for **ButtonCapture** and assign the `GameObject.SetActive` function with argument `true`.
+13. Add a slot for **ButtonContinue** and assign the `GameObject.SetActive` function with argument `true`.
+
+![Server Created preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_4.png)
+
+> We want to show some buttons only to the current session host since they're the only ones who should capture the marker images for the current session.
+
+14. Inside the `ARCSessionListener` component tab, locate the `Left Lobby ()` field.
+15. Add a slot for **ButtonStart** and assign the `GameObject.SetActive` function with argument `true`.
+16. Add a slot for **ButtonCancel** and assign the `GameObject.SetActive` function with argument `false`.
+17. Add a slot for **ButtonCapture** and assign the `GameObject.SetActive` function with argument `false`.
+18. Add a slot for **ButtonContinue** and assign the `GameObject.SetActive` function with argument `false`.
+
+![Left Lobby preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_5.png)
+
+19. Select **ARC Manager** in the Hierarchy tab of the Main Unity Window.
+20. Inside the `ARCSessionManager` component tab, locate the `Capture Completed ()` field inside the `Capture Events` dropdown.
+21. Add a slot for **ButtonCapture** and assign the `GameObject.SetActive` function with argument `false`.
+22. Add a slot for **ButtonContinue** and assign the `GameObject.SetActive` function with argument `false`.
+
+![Capture Completed preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_6.png)
+
+## Add gizmos when tracking the markers
+
+1. Right-click in the Hierarchy tab of the Main Unity Window.
+2. Select **3D > Sphere**.
+3. Rename the new `GameObject` **GizmoScanning**.
+4. Set its scale to `(0.1, 0.1, 0.1)`.
+5. Select **3D > Cube**.
+6. Rename the new `GameObject` **GizmoScanned**.
+7. Set its scale to `(0.1, 0.1, 0.1)`.
+8. Click the **Assets** folder.
+9. Make **GizmoScanning** and **GizmoScanned** prefabs by dragging them to the **Prefabs** folder.
+10. Delete **GizmoScanning** and **GizmoScanned** from the scene.
+11. Select **ARC Manager**.
+12. Inside the `ARCSetupManager` component tab, locate the `Scanning Prefab` field.
+13. Drag the **GizmoScanning** prefab from above into the empty slot.
+14. Inside the `ARCSetupManager` component tab, locate the `Marker Scanned Prefab` field.
+15. Drag the **GizmoScanned** prefab from above into the empty slot.
+
+## Testing Hello ARC
+
+Now we will test to see if everything works as expected. Build the app and deploy it to your mobile device.
+
+1. When the app starts, look around you to let AR Foundation detect your surroundings.
+2. When you're done, tap **Start**.
+
+> If you now tap **Cancel**, the session startup process will stop, and the button **Start** should show up again.
+
+3. Take a picture of (at least) two flat objects on a horizontal surface by tapping on **Capture**.
+4. When you're done, move away. Then, tap **Continue**.
+5. Now, the scanning phase begins. Hover your phone over the objects you just photographed. Let AR Foundation detect the surface.
+
+> When an image is being tracked, a small 3D sphere will appear on top of it. Once an image has been *scanned*, a cube will replace the sphere. When all images are detected, the cubes will disappear, and the static scenery will appear instead.
+
+6. If you follow the previous steps using a different device, the capture button will not show up. Instead, the app will skip to the scanning phase once the host confirms the marker images to be used.
+
+> All connected devices must scan the markers, then everyone will see the same static scenery at the same spot in the environment.
+
+Congratulations! You have created your first multiuser AR app! For the next steps, see [Building on Hello ARC](https://github.com/liggiorgio/ar-collaborative/wiki/Building-on-%22Hello-ARC%22).
 
 ---
 
