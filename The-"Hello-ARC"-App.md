@@ -112,9 +112,37 @@ You may have noticed that when adding the `ARCSetupManager` component, a `Captai
 
 ## Create a User Interface
 
-The current object setup is enough for a simple scene. Since the ARC library needs user input to work, we will create a user interface to interact with it.
+The current object setup is enough for a simple scene. Since the ARC library needs user input to work, we will create a user interface to interact with it. While this mainly consists of GUI elements, the `ARCSetupManager` component exposes some meaningful fields too.
 
-1. 
+### Creating the setup UI
+
+1. Right-click in the Hierarchy tab of the Main Unity Window.
+2. Select **UI > Button**. A **Canvas** object with a `Canvas` component will be created automatically.
+3. Rename the button `GameObject` **ButtonStart**.
+4. Expand the **ButtonStart** hierarchy, and select the nested **Text** `GameObject`.
+5. Inside the `Text` component tab, locate the `Text` field and change its content to "Start".
+6. Create three more buttons, rename them **ButtonCancel**, **ButtonCapture**, and **ButtonContinue** respectively, and change their description text accordingly.
+
+### Making the UI buttons interactive
+
+1. Select **ButtonStart** in the Hierarchy tab of the Main Unity Window.
+2. Inside the `Button` component tab, locate the `On Click()` Event field.
+3. Click `+` to create a slot.
+4. Select **ARC Manager** and drag it in the empty `Object` field.
+5. Click "No Function".
+6. Select **CaptainsMess > AutoConnect ()**.
+
+> We are adding a *listener* to the button's `OnClick` event. When the button is clicked (or tapped), the `CaptainsMess.AutoConnect()` function will be triggered.
+
+7. Repeat steps 1-6 for the other three buttons:
+   - **ButtonCancel:** add the `CaptainsMess.Cancel()` function.
+   - **ButtonCapture:** add the `ARCSetupManager.CaptureImage()` function.
+   - **ButtonContinue:** add the `ARCSetupManager.SubmitCapturedImages()` function.
+
+### Showing/hiding the UI
+
+
+
 
 ---
 
