@@ -25,7 +25,7 @@ There must be one `ARCSetupManager` only for the current session to avoid unexpe
 
 | | |
 |-|-|
-| `public void CaptureImage()` | Capture an image from the current camera input stream on the device screen. |
+| `public void CaptureImage()` | Capture an image from the current input stream from the camera on the device screen. |
 | `public void ClearCapturedImages()` | Clear all currently captured images and start anew. |
 | `public void SubmitCapturedImages()` | Confirm currently captured images and switch to the scanning phase. |
 | `public void RetryScanning()` | Restart the scanning phase if the scanning phase is finished but the Session Reference Frame hasn't been created yet. |
@@ -36,7 +36,7 @@ There must be one `ARCSetupManager` only for the current session to avoid unexpe
 
 <div align="center">
 
-| [⟨ Prev](https://github.com/liggiorgio/ar-collaborative/wiki/Scripting-API) | [Next ⟩]() |
+| [⟨ Prev](https://github.com/liggiorgio/ar-collaborative/wiki/Scripting-API) | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session-Listener-(Script-Reference)) |
 |-|-|
 
 </div>
