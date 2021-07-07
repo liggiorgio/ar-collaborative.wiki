@@ -20,7 +20,6 @@ Here you can find a general description of the library, some step-by-step guides
   - [ARC Session](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session)
   - [ARC User](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-User)
   - [ARC Entity](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Entity)
-  - [Other Components](https://github.com/liggiorgio/ar-collaborative/wiki/Other-Components)
 - [Entities](https://github.com/liggiorgio/ar-collaborative/wiki/Entities)
   - Spawning
   - Manipulation
