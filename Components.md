@@ -1,4 +1,4 @@
-This section provides a detailed description of all main components in the ARC library and a description of the support classes. It includes the following:
+This section provides a detailed description of all main components in the ARC library. It includes the following:
 
 - [ARC Setup Manager](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Setup-Manager)
 - [ARC Session Listener](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session-Listener)
