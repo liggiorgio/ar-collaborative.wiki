@@ -34,3 +34,12 @@ The **Setup Manager** let you set all configuration parameters for your multiuse
 | **Marker Scanned** | A UnityEvent invoked when clients complete scanning a marker image. The provided argument is an `int`, which refers to the *n*-th image in the Manifest. |
 | **Scanning Complete** | A UnityEvent invoked when clients complete scanning all marker images. It is invoked after the last Marker Scanned. |
 | **Session Anchor Created** | A UnityEvent invoked when the Session Reference Frame GameObject, which contains an `AR Anchor` component, is created. |
+
+---
+
+<div align="center">
+
+| [⟨ Prev](https://github.com/liggiorgio/ar-collaborative/wiki/Components) | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session-Listener) |
+|-|-|
+
+</div>
