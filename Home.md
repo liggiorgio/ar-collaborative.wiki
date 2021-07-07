@@ -15,12 +15,12 @@ Here you can find a general description of the library, some step-by-step guides
   - Networking
 - The Shared Reference Frame
 - [Components](https://github.com/liggiorgio/ar-collaborative/wiki/Components)
-  - ARC Setup Manager
-  - ARC User
-  - ARC Session Listener
-  - ARC Session
-  - ARC Entity
-  - Other Components
+  - [ARC Setup Manager](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Setup-Manager)
+  - [ARC Session Listener](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session-Listener)
+  - [ARC Session](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session)
+  - [ARC User](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-User)
+  - [ARC Entity](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Entity)
+  - [Other Components](https://github.com/liggiorgio/ar-collaborative/wiki/Other-Components)
 - [Entities](https://github.com/liggiorgio/ar-collaborative/wiki/Entities)
   - Spawning
   - Manipulation
