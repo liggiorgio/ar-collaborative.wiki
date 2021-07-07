@@ -2,7 +2,7 @@
 
 ## Description
 
-Represents an object in the current session whose position and rotation must be synchronised across the network. Can be a Rigidbody. Users can interact with it.
+Represents an object in the current session whose position and rotation must be synchronised across the network. This script must be at the root of a GameObject. Can have a Rigidbody. Users can interact with it.
 
 ## Properties
 
