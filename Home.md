@@ -23,5 +23,4 @@ Here you can find a general description of the library, some step-by-step guides
 - [Entities](https://github.com/liggiorgio/ar-collaborative/wiki/Entities)
   - Spawning
   - Manipulation
-- Event System
 - Scripting API
