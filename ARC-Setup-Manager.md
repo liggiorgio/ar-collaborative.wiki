@@ -33,7 +33,7 @@ The **Setup Manager** let you set all configuration parameters for your multiuse
 | **Receiving Complete** | A UnityEvent invoked when clients complete downloading all marker images. It is invoked after the last Marker Received. |
 | **Marker Scanned** | A UnityEvent invoked when clients complete scanning a marker image. The provided argument is an `int`, which refers to the *n*-th image in the Manifest. |
 | **Scanning Complete** | A UnityEvent invoked when clients complete scanning all marker images. It is invoked after the last Marker Scanned. |
-| **Session Anchor Created** | A UnityEvent invoked when the Session Reference Frame GameObject, which contains an `AR Anchor` component, is created. |
+| **Session Anchor Created** | A UnityEvent invoked when the Session Reference Frame GameObject, which contains an [AR Anchor](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@4.1/api/UnityEngine.XR.ARFoundation.ARAnchor.html) component, is created. |
 
 ---
 
