@@ -30,7 +30,7 @@ First, we must create a basic AR scene for the project. According to the [Scene 
 
 Your project hierarchy should now look like this:
 
-![Sample scene hierarchy](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_0.png)
+![Sample scene hierarchy](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_00.png)
 
 ## Create the Basic Components
 
@@ -149,7 +149,7 @@ In this section, we will use the `ARCSessionListener` events to control the UI v
 3. Add a slot for **ButtonStart** and assign the `GameObject.SetActive` function with argument `false`.
 4. Add a slot for **ButtonCancel** and assign the `GameObject.SetActive` function with argument `true`.
 
-![Start Connecting preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_1.png)
+![Start Connecting preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_01.png)
 
 > We are adding more *listeners* to the events. This time, they are invoked by another script rather than being triggered by clicking a button.
 
@@ -157,19 +157,19 @@ In this section, we will use the `ARCSessionListener` events to control the UI v
 6. Add a slot for **ButtonStart** and assign the `GameObject.SetActive` function with argument `true`.
 7. Add a slot for **ButtonCancel** and assign the `GameObject.SetActive` function with argument `false`.
 
-![Stop Connecting preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_2.png)
+![Stop Connecting preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_02.png)
 
 8. Inside the `ARCSessionListener` component tab, locate the `Joined Lobby ()` field.
 9. Add a slot for **ButtonStart** and assign the `GameObject.SetActive` function with argument `false`.
 10. Add a slot for **ButtonCancel** and assign the `GameObject.SetActive` function with argument `false`.
 
-![Joined Lobby preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_3.png)
+![Joined Lobby preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_03.png)
 
 11. Inside the `ARCSessionListener` component tab, locate the `Server Created ()` field.
 12. Add a slot for **ButtonCapture** and assign the `GameObject.SetActive` function with argument `true`.
 13. Add a slot for **ButtonContinue** and assign the `GameObject.SetActive` function with argument `true`.
 
-![Server Created preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_4.png)
+![Server Created preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_04.png)
 
 > We want to show some buttons only to the current session host since they're the only ones who should capture the marker images for the current session.
 
@@ -179,14 +179,14 @@ In this section, we will use the `ARCSessionListener` events to control the UI v
 17. Add a slot for **ButtonCapture** and assign the `GameObject.SetActive` function with argument `false`.
 18. Add a slot for **ButtonContinue** and assign the `GameObject.SetActive` function with argument `false`.
 
-![Left Lobby preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_5.png)
+![Left Lobby preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_05.png)
 
 19. Select **ARC Manager** in the Hierarchy tab of the Main Unity Window.
 20. Inside the `ARCSessionManager` component tab, locate the `Capture Completed ()` field inside the `Capture Events` dropdown.
 21. Add a slot for **ButtonCapture** and assign the `GameObject.SetActive` function with argument `false`.
 22. Add a slot for **ButtonContinue** and assign the `GameObject.SetActive` function with argument `false`.
 
-![Capture Completed preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_6.png)
+![Capture Completed preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_06.png)
 
 ## Add gizmos when tracking the markers
 
