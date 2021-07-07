@@ -12,16 +12,7 @@ For details about CaptainsMess usage, see [its GitHub page](https://github.com/h
 
 <div align="center">
 
-| [⟨ Prev]() | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Setup-Manager) |
-|-|-|
-
-</div>
-
----
-
-<div align="center">
-
-| [⟨ Prev](https://github.com/liggiorgio/ar-collaborative/wiki/Entities) | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Setup-Manager-(Script-Reference)) |
+| [⟨ Prev](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Entity) | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Setup-Manager-(Script-Reference)) |
 |-|-|
 
 </div>
