@@ -1,6 +1,6 @@
 [`SWITCH TO SCRIPTING`](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session-Listener-(Script-Reference))
 
-The **Session Listener** propagates events related to the networking subsystem, and exposes them in the editor Inspector. The Listener doesn't have to be a prefab to work, as long as it is already present in the Scene.
+The **Session Listener** propagates events related to the networking subsystem and exposes them in the editor Inspector. The Listener doesn't have to be a prefab to work, as long as it is already present in the Scene.
 
 ![ARC Session Listener inspector preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_8.png)
 
