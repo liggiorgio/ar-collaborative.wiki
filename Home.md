@@ -13,7 +13,7 @@ Here you can find a general description of the library, some step-by-step guides
 - [Usage Considerations](https://github.com/liggiorgio/ar-collaborative/wiki/Usage-Considerations)
   - Surroundings Detection
   - Networking
-- The Shared Reference Frame
+- The Session Reference Frame
 - [Components](https://github.com/liggiorgio/ar-collaborative/wiki/Components)
   - [ARC Setup Manager](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Setup-Manager)
   - [ARC Session Listener](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session-Listener)
