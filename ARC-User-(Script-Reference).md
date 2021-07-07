@@ -2,7 +2,7 @@
 
 ## Description
 
-Controls user movement (both position and rotation) in the session. 
+Reference a single user in the current session. Controls user movement (both position and rotation) in the session. 
 
 ## Properties
 
