@@ -182,7 +182,7 @@ There are more actions available for entities: rotate, scale, throw, snap to pos
 
 <div align="center">
 
-| [⟨ Prev](https://github.com/liggiorgio/ar-collaborative/wiki/The-%22Hello-ARC%22-App/_edit) | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/The-Session-Reference-Frame) |
+| [⟨ Prev](https://github.com/liggiorgio/ar-collaborative/wiki/The-%22Hello-ARC%22-App) | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/The-Session-Reference-Frame) |
 |-|-|
 
 </div>
