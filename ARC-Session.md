@@ -2,7 +2,7 @@
 
 The **Session** is a script attached to a GameObject, which is instantiated on each device when successfully connected to a network lobby. The **Session** registers all networked GameObject that will be spawned and destroyed, and manages the sending and receiving of the marker images from the session host. It also exposes useful script functions to perform raycasts in the session local space.
 
-![ARC Setup Manager inspector preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_9.png)
+![ARC Setup Manager inspector preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_09.png)
 
 ## Properties
 
