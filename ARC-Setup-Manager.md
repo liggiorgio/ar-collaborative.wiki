@@ -2,7 +2,7 @@
 
 The **Setup Manager** let you set all configuration parameters for your multiuser session. It defines how many marker images are required, their scaling ratio before sending them across the network, and how long a marker takes to be scanned. It exposes some fields used to give users visual feedback while using the app. The Manager interacts with other **AR Trackable Managers** to create the multiuser session as well.
 
-![ARC Setup Manager inspector preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_7.png)
+![ARC Setup Manager inspector preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_07.png)
 
 ## Properties
 
