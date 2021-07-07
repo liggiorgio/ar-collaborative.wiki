@@ -12,7 +12,7 @@ For details about CaptainsMess usage, see [its GitHub page](https://github.com/h
 
 <div align="center">
 
-| [⟨ Prev]() | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Setup-Manager) |
+| [⟨ Prev](https://github.com/liggiorgio/ar-collaborative/wiki/The-Session-Reference-Frame) | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Setup-Manager) |
 |-|-|
 
 </div>
