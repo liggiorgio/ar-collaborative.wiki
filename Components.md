@@ -5,7 +5,6 @@ This section provides a detailed description of all main components in the ARC l
 - [ARC Session](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session)
 - [ARC User](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-User)
 - [ARC Entity](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Entity)
-- [Other Components](https://github.com/liggiorgio/ar-collaborative/wiki/Other-Components)
 
 For details about CaptainsMess usage, see [its GitHub page](https://github.com/hengineer/CaptainsMess).
 
