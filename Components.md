@@ -13,7 +13,7 @@ For details about CaptainsMess usage, see [its GitHub page](https://github.com/h
 
 <div align="center">
 
-| [⟨ Prev]() | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/First-Steps-with-ARC) |
+| [⟨ Prev]() | [Next ⟩](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Setup-Manager) |
 |-|-|
 
 </div>
