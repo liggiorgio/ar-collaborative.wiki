@@ -10,10 +10,7 @@ Here you can find a general description of the library, some step-by-step guides
   - [How ARC Works](https://github.com/liggiorgio/ar-collaborative/wiki/How-ARC-Works)
   - [The "Hello ARC" App](https://github.com/liggiorgio/ar-collaborative/wiki/The-%22Hello-ARC%22-App)
   - [Building on "Hello ARC"](https://github.com/liggiorgio/ar-collaborative/wiki/Building-on-%22Hello-ARC%22)
-- [Usage Considerations](https://github.com/liggiorgio/ar-collaborative/wiki/Usage-Considerations)
-  - Surroundings Detection
-  - Networking
-- The Session Reference Frame
+- [The Session Reference Frame](https://github.com/liggiorgio/ar-collaborative/wiki/The-Session-Reference-Frame)
 - [Components](https://github.com/liggiorgio/ar-collaborative/wiki/Components)
   - [ARC Setup Manager](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Setup-Manager)
   - [ARC Session Listener](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session-Listener)
