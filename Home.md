@@ -20,10 +20,7 @@ Here you can find a general description of the library, some step-by-step guides
   - [ARC Session](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session)
   - [ARC User](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-User)
   - [ARC Entity](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Entity)
-- [Entities](https://github.com/liggiorgio/ar-collaborative/wiki/Entities)
-  - Spawning
-  - Manipulation
-- Scripting API
+- [Scripting API](https://github.com/liggiorgio/ar-collaborative/wiki/Scripting-API)
   - [ARC Setup Manager](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Setup-Manager-(Script-Reference))
   - [ARC Session Listener](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session-Listener-(Script-Reference))
   - [ARC Session](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session-(Script-Reference))
