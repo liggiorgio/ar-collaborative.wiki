@@ -2,9 +2,9 @@ AR Collaborative, ARC for short, is a library built for the Unity game engine to
 
 | Installation | Getting Started | Learning More |
 |--------------|-----------------|---------------|
-| [Importing the Library in Unity](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library) | [How the Library Works](https://github.com/liggiorgio/ar-collaborative/wiki/How-ARC-Works) | [Usage Considerations](https://github.com/liggiorgio/ar-collaborative/wiki/Usage-Considerations) |
-| | [Your First Multiuser App](https://github.com/liggiorgio/ar-collaborative/wiki/The-%22Hello-ARC%22-App) | The Session Reference Frame |
-| | [Building on the First App](https://github.com/liggiorgio/ar-collaborative/wiki/Building-on-%22Hello-ARC%22) | [Components Description](https://github.com/liggiorgio/ar-collaborative/wiki/Components) |
+| [Importing the Library in Unity](https://github.com/liggiorgio/ar-collaborative/wiki/Importing-the-Library) | [How the Library Works](https://github.com/liggiorgio/ar-collaborative/wiki/How-ARC-Works) | [The Session Reference Frame](https://github.com/liggiorgio/ar-collaborative/wiki/The-Session-Reference-Frame) |
+| | [Your First Multiuser App](https://github.com/liggiorgio/ar-collaborative/wiki/The-%22Hello-ARC%22-App) | [Components Description](https://github.com/liggiorgio/ar-collaborative/wiki/Components) |
+| | [Building on the First App](https://github.com/liggiorgio/ar-collaborative/wiki/Building-on-%22Hello-ARC%22) | |
 
 You can also download the [ARC Sandbox sample app](https://github.com/liggiorgio/ar-collaborative/tree/master/Assets/Examples/ARCSandbox) to discover at a glance what is possible to create with the library!
 
