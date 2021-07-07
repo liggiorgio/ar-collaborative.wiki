@@ -24,3 +24,8 @@ Here you can find a general description of the library, some step-by-step guides
   - Spawning
   - Manipulation
 - Scripting API
+  - [ARC Setup Manager](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Setup-Manager-(Script-Reference))
+  - [ARC Session Listener](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session-Listener-(Script-Reference))
+  - [ARC Session](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Session-(Script-Reference))
+  - [ARC User](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-User-(Script-Reference))
+  - [ARC Entity](https://github.com/liggiorgio/ar-collaborative/wiki/ARC-Entity-(Script-Reference))
