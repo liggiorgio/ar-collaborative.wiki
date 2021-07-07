@@ -2,6 +2,8 @@
 
 An **Entity** is an object spawned in the session space that needs synchronisation across all connected clients.
 
+![ARC Entity inspector preview](https://github.com/liggiorgio/ar-collaborative/blob/master/Wiki/wiki_11.png)
+
 ---
 
 <div align="center">
