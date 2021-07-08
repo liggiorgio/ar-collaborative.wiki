@@ -25,7 +25,7 @@ It is instantiated on each device, so you can attach additional scripts to the s
 | `public static void Destroy(GameObject entity)` | *Server only, call via Command.* Destroy an object across the network. |
 | `public static ARCEntity RaycastEntity(Vector3 from, Vector3 direction, float maxDistance, int layerMask)` | Perform a raycast in `ARCSession.origin`'s local space and returns an `ARCEntity`, `null` otherwise. `from` and `direction` are expressed in `ARCSession.origin`'s local space. |
 | `public static Vector3 RaycastPosition(Vector3 from, Vector3 direction, float maxDistance, int layerMask)` | Perform a raycast in `ARCSession.origin`'s local space and returns a `Vector3`, `Vector3.negativeInfinity` otherwise. `from` and `direction` are expressed in `ARCSession.origin`'s local space. |
-| `public void SetSessionSpacePose(Vector3 displacement, float orientation)` | Move **ARCSessionOrigin** to `displacement` and rotates it along the Y-axis of `orientation` degrees. New position and rotation are defined in **ARCSessionAnchor** local space. |
+| `public void SetSessionSpacePose(Vector3 displacement, float orientation)` | *Server only, call via Command.* Move **ARCSessionOrigin** to `displacement` and rotates it along the Y-axis of `orientation` degrees. New position and rotation are defined in **ARCSessionAnchor** local space. |
 
 ---
 
